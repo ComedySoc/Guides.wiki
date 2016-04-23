@@ -6,7 +6,7 @@
 
 3. Edit the file as appropriate. Schedules have the following structure:
 
-    - title: The title of the event
+     - title: The title of the event
 
      - datetime: The date and time the event starts. It should be in the following format **YYYY-MM-DD HH-MM-SS**
 
